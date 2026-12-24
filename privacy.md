@@ -14,7 +14,9 @@ Care Alarm stores only what it needs to ring alarms on one person's iPhone and t
 
 ## What we store, and why
 
-Everything here is used to run Care Alarm, keep it secure and show who agreed to our terms. We don't use it for anything else.
+Everything here is used to run Care Alarm, keep it secure and show who agreed to our terms. We don't use it for anything else. Without it, Care Alarm can't work for you.
+
+Some of it comes from your family rather than from you, such as alarm names. We use it for the same reasons, and your family can see it too.
 
 | Information | Why we need it |
 | --- | --- |
@@ -24,6 +26,8 @@ Everything here is used to run Care Alarm, keep it secure and show who agreed to
 | A history of changes, such as who added or deleted an alarm | So everyone can see what changed |
 | The time zone of the iPhone where alarms ring | To work out when each alarm is due there |
 | Whether alarms and notifications are allowed on that iPhone | To warn the family when alarms may not ring |
+| Whether each family member's iPhone can show our notifications | So the family knows who wouldn't get a warning |
+| The language the app is in on each iPhone | To write its notifications in that language |
 | When each iPhone last contacted our server | To show whether the iPhone where alarms ring is reachable |
 | A notification address that Apple gives each iPhone | To send notifications |
 | A scrambled copy of each iPhone's private key | To check that a request comes from a connected iPhone |
@@ -41,7 +45,7 @@ Everything here is used to run Care Alarm, keep it secure and show who agreed to
 ## Who can see it
 
 - **Your family.** Everyone the person with the alarms has allowed can see the names, alarms, answers, history, time zone and iPhone status above. Someone still waiting to be allowed sees only that person's name and a matching number.
-- **Cloudflare** hosts our server and stores the information for us. It also handles the internet address of every iPhone that connects. Information may be stored or handled outside your country. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
+- **Cloudflare** hosts our server and stores the information for us. It also handles the internet address of every iPhone that connects. Information may be stored or handled outside your country, including in the United States. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 - **Apple** delivers our notifications, which can include names, alarm names and alarm times. See [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 - **Us.** We can technically read what is on the server. We look only when we need to fix a problem, keep the service secure, answer your request or follow the law.
 - **Authorities,** if the law requires us to share something.
@@ -82,13 +86,23 @@ The person whose iPhone rings decides who can join. They can pause alarms, remov
 
 Depending on where you live, you may have the right to see, correct, delete or get a copy of your information, to object to how it is used, or to withdraw your consent. Write to us to ask. We may need to check that the information is yours. You can also complain to your local privacy regulator.
 
+### If you live in Australia, New Zealand or Singapore
+
+- **Who is responsible:** Taryn Weiss decides how Care Alarm handles your information. Taryn is also its privacy officer for New Zealand and its data protection officer for Singapore. The contact details are at the end of this policy.
+- **Seeing or correcting your information:** Write to us. We'll answer within 20 working days.
+- **Withdrawing your consent:** Leave the family, turn Care Alarm off or write to us. Care Alarm then can't work for you. We still keep the proof of agreement described above.
+- **Complaints:** Write to us first, and tell us what happened. We'll look into it and answer within 30 days. If you aren't happy with our answer, you can contact:
+  - in Australia, the [Office of the Australian Information Commissioner](https://www.oaic.gov.au/)
+  - in New Zealand, the [Office of the Privacy Commissioner](https://www.privacy.org.nz/your-rights/making-a-complaint-to-the-privacy-commissioner/)
+  - in Singapore, the [Personal Data Protection Commission](https://www.pdpc.gov.sg/)
+
 ## If you email us
 
 We receive your email address and whatever you include in your message. We use it only to reply to you and to improve the app. We keep it no longer than necessary for that, and you can ask us to delete it at any time. Please don't send medical details.
 
 ## Security
 
-Information is encrypted while it travels between your iPhone, our server and Apple. Each iPhone has its own private key, and removing someone cuts off their access straight away. No system is perfectly secure, so we can't promise that nothing will ever go wrong.
+Information is encrypted while it travels between your iPhone, our server and Apple. Each iPhone has its own private key, and removing someone cuts off their access straight away. No system is perfectly secure, so we can't promise that nothing will ever go wrong. If your information is lost, or someone sees it who shouldn't, and that could seriously harm you, we'll tell you and the right regulator as the law requires.
 
 ## If someone can't agree for themselves
 
