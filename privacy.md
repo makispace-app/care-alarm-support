@@ -10,7 +10,7 @@ Care Alarm stores only what it needs to ring alarms on one person's iPhone and t
 - The app doesn't ask for your email address, phone number, location, contacts or Apple account.
 - Your family can see your alarms and whether you answered them. That is what the app is for.
 - Cloudflare runs our server and Apple delivers our notifications, so some information passes through both.
-- Turning Care Alarm off on the iPhone where alarms ring deletes the family's information from our server.
+- Turning Care Alarm off on the iPhone where alarms ring deletes the family's information from our server, except proof of who agreed to our terms.
 
 ## What we store, and why
 
@@ -27,7 +27,7 @@ Everything here is used to run Care Alarm, keep it secure and show who agreed to
 | When each iPhone last contacted our server | To show whether the iPhone where alarms ring is reachable |
 | A notification address that Apple gives each iPhone | To send notifications |
 | A scrambled copy of each iPhone's private key | To check that a request comes from a connected iPhone |
-| Which version of the terms each person agreed to, and when | To keep a record of the agreement |
+| Which version of the terms each person agreed to, when, and in which language | To keep a record of the agreement |
 | If someone agreed for a person who can't agree themselves: their full name, and when | To keep a record of who gave permission |
 | Internet (IP) address, or the first half of a longer one, when someone creates or joins a family | To stop people guessing invite codes or flooding the server |
 | If a family member buys a plan: which plan, when it ends, whether it renews, Apple's purchase number and who bought it | To know whether the family can add and change alarms, and to show who pays |
@@ -52,7 +52,7 @@ We don't share your information with anyone else. We require the companies that 
 
 | Information | Kept for |
 | --- | --- |
-| Names, current alarms, settings and terms records | Until you delete them, leave, are removed, or Care Alarm is turned off |
+| Names, current alarms and settings | Until you delete them, leave, are removed, or Care Alarm is turned off |
 | Rings and answers | About 30 days |
 | History of changes | The latest 100 entries, however old |
 | Recent versions of the alarm list | The latest 10 |
@@ -60,17 +60,20 @@ We don't share your information with anyone else. We require the companies that 
 | Invite codes | Up to 24 hours |
 | Internet addresses we store to limit tries | Up to 1 hour |
 | Plan details | As long as the family's other information. A link between Apple's purchase number and the families it covers is kept for about 90 days after the plan ends, or until those families are deleted |
+| Proof that someone agreed to our terms | 6 years after they leave or are removed, or the family is deleted |
 | A family with no alarms and nobody connected | Deleted after about 30 days without contact from the iPhone where alarms ring |
 | Any other family that nobody uses | Deleted after 12 months without contact from any connected iPhone |
 
 Before we delete a family after 12 months, we send a notification to its connected iPhones about 30 days ahead, and again about 7 days ahead. Opening the app or tapping "I'm OK" keeps everything. The notifications can't reach an iPhone that has notifications turned off or no longer has the app.
 
+The proof of agreement is the person's name, whether alarms rang on their iPhone, the versions of the terms they agreed to, when and in which language, the name of anyone who agreed for them, when they left, and the codes our server used for them and their family. We use it only to show what was agreed, for example in a dispute.
+
 Cloudflare may keep recovery copies for up to 30 days after something is deleted.
 
 ## How to delete it
 
-- **If alarms ring on your iPhone:** open **Family** and choose **Turn off Care Alarm**. This deletes the whole family's information from our server and removes the alarms from your iPhone.
-- **If you set alarms for someone:** open **Settings** in the app and choose to stop setting alarms for them. This deletes your entry, including your notification address and terms record. Alarms you set stay, with your name on them, until someone deletes them. Your name can also stay in the family's history.
+- **If alarms ring on your iPhone:** open **Family** and choose **Turn off Care Alarm**. This deletes the whole family's information from our server, except the proof of agreement described above, and removes the alarms from your iPhone.
+- **If you set alarms for someone:** open **Settings** in the app and choose to stop setting alarms for them. This deletes your entry, including your notification address, but we keep the proof of agreement described above. Alarms you set stay, with your name on them, until someone deletes them. Your name can also stay in the family's history.
 - **Deleting the app isn't enough.** It doesn't delete what is on our server, so use the options above first. If you've already deleted the app, write to us. We don't know who our users are, so we may need details from you to find your information, and may not always be able to.
 
 ## Your choices and rights
